@@ -1,6 +1,6 @@
 
 
-Based on the roadmap provided above, create a **complete, industry-oriented, Google Colab-ready Jupyter Notebook (`.ipynb`) for DAY 04 only**.
+Based on the roadmap provided above, create a **complete, industry-oriented, Google Colab-ready Jupyter Notebook (`.ipynb`) for DAY 06 only**.
 
 ### 1. Concept Coverage
 - Cover every concept, subtopic, and learning objective listed for the specified day in the roadmap.
@@ -25,7 +25,7 @@ For every concept:
 - Keep all practice strictly within the specified day's syllabus.
 
 ### 4. Ten Assignments with Solutions (dont give tough, complicated omes, keep it easy and moderate all 10 )
-Create exactly **10 carefully designed assignments**, strictly based on DAY 01 concepts.
+Create exactly **10 carefully designed assignments**, strictly based on DAY 06 concepts. keep this industry relevant but not unnecessary complicated task, syntax and example. 
 
 For each assignment:
 - Provide a clearly defined problem statement.
@@ -53,12 +53,12 @@ Before delivering the notebook, verify that:
 - All code cells are syntactically correct and executable in Google Colab.
 - Expected outputs are accurate.
 - All 10 assignments have complete, working solutions.
-- No assignment or interview question goes beyond DAY 03.
+- No assignment or interview question goes beyond DAY 06.
 - Sections follow a logical learning sequence.
 - Markdown formatting, code blocks, headings, and tables are clean and professional.
 
 ### Final Deliverable
-Generate and provide the actual downloadable **`DAY_04_Python_Learning.ipynb`** file, not merely notebook code or instructions.
+Generate and provide the actual downloadable **`DAY_06_Python_Learning.ipynb`** file, not merely notebook code or instructions.
 
 The notebook must be self-contained, well-structured, beginner-friendly, practical, and suitable for systematic learning and Data Science, ML, AI Engineering, and FDE interview preparation.
 
@@ -66,4 +66,4 @@ The notebook must be self-contained, well-structured, beginner-friendly, practic
 
 
 
-do not complicated syntax without any reason , keep syntax easy but keep depth do not make the logic complicate unnecessarily for both examples and assignments . please also maintain that that the coding labs , ASSIGMENTS are not unneccesarily complicated
+do not complicated syntax without any reason , keep syntax easy but keep depth do not make the logic complicate unnecessarily for both examples and assignments . please also maintain that that the coding labs , ASSIGMENTS are not unnecessarily complicated

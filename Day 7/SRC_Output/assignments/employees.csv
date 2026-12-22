@@ -1,0 +1,6 @@
+employee_id,name,salary
+101,Asha,55000
+102,,48000
+abc,Ravi,52000
+104,Meera,-100
+105,Kiran,61000.5

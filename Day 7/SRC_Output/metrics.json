@@ -1,0 +1,10 @@
+{
+  "model": "random_forest",
+  "accuracy": 0.93,
+  "labels": [
+    "cat",
+    "dog"
+  ],
+  "notes": null,
+  "city": "Zürich"
+}

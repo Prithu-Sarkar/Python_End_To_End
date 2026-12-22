@@ -1,0 +1,2 @@
+# This project uses only the Python standard library.
+# If you add packages, pin them here, e.g.  python-dotenv==1.0.1

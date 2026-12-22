@@ -1,0 +1,5 @@
+{
+  "model": "logistic_regression",
+  "accuracy": 0.91,
+  "f1": 0.88
+}

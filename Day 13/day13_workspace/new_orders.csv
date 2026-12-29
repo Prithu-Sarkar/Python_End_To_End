@@ -1,0 +1,7 @@
+order_id,customer,amount,order_date,city
+7,Sara,480,2026-03-08,Pune
+8, john ,650,2026-03-12,
+8, john ,650,2026-03-12,
+9,,100,2026-03-13,Delhi
+10,Meena,abc,2026-03-14,Delhi
+11,Ravi,200,14/03/2026,Mumbai

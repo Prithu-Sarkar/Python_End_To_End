@@ -1,0 +1,4 @@
+time_utc,name,params,cv_roc_auc,seed,sklearn,data_md5
+2026-12-29T15:28:45+00:00,logreg_grid,{'model__C': 10},0.8534,42,1.6.1,61fdd54abd
+2026-12-29T15:28:45+00:00,logreg_random,{'model__C': 21.42302175774105},0.8533,42,1.6.1,61fdd54abd
+2026-12-29T15:29:14+00:00,final_forest,{'model__max_depth': 9},0.8724,42,1.6.1,61fdd54abd
